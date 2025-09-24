@@ -1,0 +1,5 @@
+# AWALNYA BUAT INI
+python -m venv .venv
+
+# KALO MAU AKTIFIN VENVNYA
+.\.venv\Scripts\activate.bat
